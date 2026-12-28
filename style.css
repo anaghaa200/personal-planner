@@ -1,0 +1,259 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #F8F6FC;
+    color: #393449;
+}
+
+.app-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 230px;
+    background: #EAE3F5;
+    padding: 30px 20px;
+}
+
+.sidebar h2 {
+    margin-bottom: 35px;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.sidebar a {
+    text-decoration: none;
+    color: #625875;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.sidebar a:hover {
+    background: #DCD0EC;
+}
+
+/* Main Content */
+.main-content {
+    flex: 1;
+    padding: 40px;
+}
+
+header {
+    margin-bottom: 30px;
+}
+
+header p {
+    color: #888092;
+    margin-top: 8px;
+}
+
+/* Statistics */
+.stats {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 35px;
+}
+
+.stat-card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    flex: 1;
+    box-shadow: 0 3px 12px #00000008;
+}
+
+.stat-card p {
+    font-size: 28px;
+    margin-top: 12px;
+    color: #987BC2;
+}
+
+/* Task Sections */
+.task-section {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+}
+
+.task-section h2 {
+    margin-bottom: 20px;
+}
+
+/* Form */
+#taskForm {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+input, button {
+    padding: 12px;
+    border: 1px solid #E4DEEB;
+    border-radius: 9px;
+    font-size: 14px;
+}
+
+#taskInput {
+    flex: 2;
+    min-width: 180px;
+}
+
+button {
+    background: #A88BCB;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #9272BA;
+}
+
+@media (max-width: 700px) {
+    .sidebar {
+        width: 150px;
+    }
+
+    .main-content {
+        padding: 20px;
+    }
+
+    .stats {
+        flex-direction: column;
+    }
+}
+.task-item button {
+    margin-top: 12px;
+     margin-bottom: 15px;
+    margin-right: 10px;
+    padding: 9px 15px;
+    
+}
+
+.task-item button:last-child {
+    background: #E7A1A9;
+}
+
+.task-item button:last-child:hover {
+    background: #D88792;
+}
+.overdue {
+    border-left: 4px solid #e58b8b;
+    background-color: #fff0f0;
+       padding-left: 12px;
+}
+
+/* Monthly Calendar */
+
+.calendar-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.calendar-header h3 {
+    margin: 0;
+    color: #554765;
+}
+
+.calendar-header button {
+    background-color: #a98acb;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 16px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 8px;
+    margin-bottom: 25px;
+}
+
+.calendar-day-heading {
+    text-align: center;
+    font-weight: bold;
+    color: #806b98;
+    padding: 10px 2px;
+}
+
+.calendar-day {
+    background-color: #f1eafa;
+    color: #554765;
+    border: none;
+    border-radius: 10px;
+    padding: 14px 4px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.calendar-day:hover {
+    background-color: #ddc9ef;
+}
+
+.calendar-day.has-tasks {
+    background-color: #f6dce8;
+    border: 2px solid #e7a9c2;
+}
+
+.calendar-day.selected-day {
+    background-color: #a98acb;
+    color: white;
+    font-weight: bold;
+}
+
+#selectedDateLabel {
+    color: #554765;
+    margin-top: 20px;
+}
+
+#calendarTasks p {
+    background-color: #f8f1fb;
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+/* Daily Motivation Card */
+
+.motivation-card {
+    background: linear-gradient(135deg, #f1e7fa, #fce8ef);
+    padding: 22px;
+    border-radius: 18px;
+    margin: 20px 0;
+    text-align: center;
+}
+
+.motivation-card h2 {
+    color: #705887;
+    margin-bottom: 12px;
+}
+
+.motivation-card p {
+    color: #665574;
+    font-size: 16px;
+    font-style: italic;
+}
+.motivation-card {
+    display: block !important;
+    background: pink !important;
+    min-height: 100px;
+}

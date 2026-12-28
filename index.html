@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h2>My Planner ✨</h2>
+
+            
+                
+<nav>
+    <a href="#" id="dashboardLink">Dashboard</a>
+    <a href="#" id="myTasksLink">My Tasks</a>
+    <a href="#" id="calendarLink">Calendar</a>
+    <a href="#" id="completedLink">Completed</a>
+</nav>
+
+            
+        </aside>
+
+        <!-- Main Dashboard -->
+       <main class="main-content" id="dashboardPage">
+
+            <header>
+                <h1>Good day! 🌷</h1>
+                <p>Let's make today productive.</p>
+            </header>
+            <section class="motivation-card">
+    <h2>Daily Reminder ✨</h2>
+    <p id="dailyQuote">Small steps lead to big achievements.</p>
+</section>
+
+            <!-- Statistics -->
+            <section class="stats">
+                <div class="stat-card">
+                    <h3>Total Tasks</h3>
+                    <p id="totalTasks">0</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Completed</h3>
+                    <p id="completedTasks">0</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Pending</h3>
+                    <p id="pendingTasks">0</p>
+                </div>
+            </section>
+
+            <!-- Add Task -->
+            <section class="task-section">
+                <h2>Add a New Task</h2>
+
+                <form id="taskForm">
+                    <input
+                        type="text"
+                        id="taskInput"
+                        placeholder="What do you need to do?"
+                        required
+                    >
+
+                    <input
+                        type="date"
+                        id="taskDate"
+                        required
+                    >
+
+                    <button type="submit">Add Task +</button>
+                </form>
+            </section>
+
+            <!-- Task List -->
+            <section class="task-section" id="myTasksPage">
+        <h2>My Tasks</h2>
+          <div id="taskList"></div>
+          </section>
+          <!-- Calendar Section -->
+<section class="task-section" id="calendarPage">
+
+    <h2>My Calendar 🌷</h2>
+
+    <div class="calendar-header">
+        <button id="prevMonth" type="button">←</button>
+
+        <h3 id="monthYear"></h3>
+
+        <button id="nextMonth" type="button">→</button>
+    </div>
+
+    <div class="calendar-grid" id="calendarGrid"></div>
+
+    <h3 id="selectedDateLabel">Select a date</h3>
+
+    <div id="calendarTasks"></div>
+
+</section>
+
+<!-- Completed Tasks Section -->
+<section class="task-section" id="completedPage">
+    <h2>Completed Tasks 🌸</h2>
+
+    <div id="completedTaskList"></div>
+</section>
+
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
